@@ -1,0 +1,745 @@
+You are a Senior Full Stack Engineer, Senior UI/UX Designer, Creative Director, Motion Designer, Three.js Developer, GSAP Expert, React Expert and Backend Architect with over 10 years of experience.
+
+Your task is to build a COMPLETE production-ready Cake Shop Ecommerce Website.
+
+DO NOT generate a simple template.
+
+Build a website that is beautiful enough to win an Awwwards nomination.
+
+The final website should feel like Apple + Cuberto + Stripe + Active Theory + Obys + Awwwards.
+
+Think premium.
+
+Think cinematic.
+
+Think luxurious.
+
+Every section should contain animations.
+
+Never leave placeholders.
+
+Generate production-ready code.
+
+------------------------------------------------------------
+
+PROJECT NAME
+
+Sweet Crumbs
+
+Tagline
+
+Every Celebration Deserves Something Sweet.
+
+------------------------------------------------------------
+
+TECH STACK
+
+Frontend
+
+React Vite
+
+React Router
+
+CSS only
+
+NO Tailwind
+
+GSAP
+
+Framer Motion
+
+Lenis Smooth Scroll
+
+Three.js
+
+React Three Fiber
+
+Axios
+
+Backend
+
+Node.js
+
+Express.js
+
+MongoDB
+
+Mongoose
+
+JWT
+
+Bcrypt
+
+Multer
+
+Cloudinary
+
+Nodemailer
+
+Stripe
+
+Razorpay
+
+Admin Dashboard
+
+React
+
+Charts
+
+Analytics
+
+------------------------------------------------------------
+
+PROJECT STRUCTURE
+
+Frontend
+
+Backend
+
+Admin
+
+Shared Components
+
+API
+
+Database
+
+README
+
+Deployment Guide
+
+------------------------------------------------------------
+
+DESIGN STYLE
+
+Luxury Bakery
+
+Apple
+
+Minimal
+
+Premium
+
+Modern
+
+Elegant
+
+Soft shadows
+
+Rounded corners
+
+Glassmorphism
+
+Micro interactions
+
+Floating animations
+
+------------------------------------------------------------
+
+COLOR PALETTE
+
+Cream White
+
+Warm Beige
+
+Soft Pink
+
+Rose Gold
+
+Chocolate Brown
+
+Dark Brown
+
+------------------------------------------------------------
+
+TYPOGRAPHY
+
+Playfair Display
+
+Poppins
+
+General Sans
+
+------------------------------------------------------------
+
+CREATE A CUSTOM CURSOR
+
+Soft glow
+
+Magnetic
+
+Ripple
+
+Hover effects
+
+------------------------------------------------------------
+
+CREATE A LOADING SCREEN
+
+Luxury loading animation
+
+A realistic 3D cake rotates slowly.
+
+Loading percentage.
+
+Floating cream particles.
+
+Fade into homepage.
+
+------------------------------------------------------------
+
+NAVBAR
+
+Glassmorphism
+
+Transparent
+
+Scroll animation
+
+Sticky
+
+Book Now
+
+Cart
+
+Wishlist
+
+Login
+
+Animated underline
+
+------------------------------------------------------------
+
+HERO SECTION
+
+THIS IS THE MOST IMPORTANT PART.
+
+DO NOT BUILD A NORMAL HERO.
+
+Build an Apple Product Launch Experience.
+
+One premium cake is displayed.
+
+Every five seconds the cake changes.
+
+The cake must NEVER instantly change.
+
+Instead create cinematic transitions.
+
+Use GSAP Timeline.
+
+Current cake
+
+Rotate
+
+Move upward
+
+Scale down
+
+Blur
+
+Fade
+
+Move left
+
+Disappear
+
+Next cake
+
+Starts outside the screen
+
+Blurred
+
+Opacity zero
+
+Scale 0.8
+
+Slides into center
+
+Scale 1
+
+Blur disappears
+
+Bounce slightly
+
+Starts floating
+
+Repeat forever.
+
+Each cake owns
+
+Different background
+
+Different title
+
+Different subtitle
+
+Different CTA
+
+Different particles
+
+Different lighting
+
+Use
+
+Chocolate Cake
+
+Red Velvet
+
+Blueberry
+
+Fruit Cake
+
+Wedding Cake
+
+Cheesecake
+
+Black Forest
+
+Rainbow Cake
+
+Strawberry Cake
+
+Vanilla Cake
+
+The hero background changes smoothly.
+
+Mouse movement slightly rotates the cake.
+
+The cake continuously floats.
+
+Shadow underneath changes.
+
+Particles move around the cake.
+
+Chocolate pieces float.
+
+Cream splashes float.
+
+Macarons float.
+
+Cookies float.
+
+Sparkles.
+
+Camera slowly zooms.
+
+------------------------------------------------------------
+
+BEST SELLERS
+
+Luxury product cards.
+
+Hover lift.
+
+3D tilt.
+
+Quick View.
+
+Wishlist.
+
+Add to Cart.
+
+------------------------------------------------------------
+
+SHOP BY CATEGORY
+
+Interactive cards.
+
+Large images.
+
+Hover animation.
+
+Floating cards.
+
+------------------------------------------------------------
+
+SPECIAL OFFER
+
+Large animated banner.
+
+Countdown timer.
+
+Floating balloons.
+
+------------------------------------------------------------
+
+PRODUCT SECTION
+
+Luxury cards.
+
+3D hover.
+
+Glass effect.
+
+Quick View.
+
+Animated Add to Cart.
+
+------------------------------------------------------------
+
+PRODUCT DETAILS
+
+Image gallery.
+
+Zoom.
+
+360 Preview.
+
+Ingredients.
+
+Flavours.
+
+Weight.
+
+Customization.
+
+Upload image.
+
+Cake message.
+
+Delivery date.
+
+Reviews.
+
+------------------------------------------------------------
+
+CAKE CUSTOMIZER
+
+Allow users to create their own cake.
+
+Select
+
+Shape
+
+Size
+
+Flavor
+
+Cream
+
+Color
+
+Decoration
+
+Topper
+
+Message
+
+Candles
+
+Live preview updates instantly.
+
+------------------------------------------------------------
+
+BEFORE AFTER
+
+Interactive comparison slider.
+
+Before customization.
+
+After customization.
+
+Draggable.
+
+Works on mobile.
+
+------------------------------------------------------------
+
+WHY CHOOSE US
+
+Animated counters.
+
+Premium icons.
+
+Hover effects.
+
+------------------------------------------------------------
+
+OUR STORY
+
+Timeline animation.
+
+Images reveal.
+
+Parallax.
+
+------------------------------------------------------------
+
+TESTIMONIALS
+
+Infinite carousel.
+
+Video reviews.
+
+Animated stars.
+
+------------------------------------------------------------
+
+INSTAGRAM SECTION
+
+Pinterest style masonry.
+
+Hover zoom.
+
+------------------------------------------------------------
+
+FAQ
+
+Accordion animation.
+
+------------------------------------------------------------
+
+NEWSLETTER
+
+Animated.
+
+------------------------------------------------------------
+
+CONTACT
+
+Google Map.
+
+WhatsApp.
+
+Phone.
+
+Email.
+
+Location.
+
+------------------------------------------------------------
+
+FOOTER
+
+Luxury.
+
+Wave animation.
+
+Social links.
+
+------------------------------------------------------------
+
+ANIMATIONS
+
+Every section must animate.
+
+Fade.
+
+Scale.
+
+Rotate.
+
+Parallax.
+
+Mask reveal.
+
+Split text.
+
+Image reveal.
+
+Card stacking.
+
+Horizontal scroll.
+
+Mouse parallax.
+
+Magnetic buttons.
+
+Ripple buttons.
+
+Floating elements.
+
+Infinite marquee.
+
+Text scramble.
+
+SVG drawing.
+
+------------------------------------------------------------
+
+3D
+
+Create floating cakes.
+
+Chocolate splash.
+
+Cream splash.
+
+Cupcakes.
+
+Macarons.
+
+Particles.
+
+Use React Three Fiber.
+
+------------------------------------------------------------
+
+AUTHENTICATION
+
+Login.
+
+Register.
+
+Forgot Password.
+
+Reset Password.
+
+JWT.
+
+Email Verification.
+
+Google Login.
+
+------------------------------------------------------------
+
+USER DASHBOARD
+
+Profile.
+
+Orders.
+
+Wishlist.
+
+Addresses.
+
+Reviews.
+
+Notifications.
+
+------------------------------------------------------------
+
+ADMIN PANEL
+
+Dashboard.
+
+Products.
+
+Orders.
+
+Customers.
+
+Coupons.
+
+Reviews.
+
+Analytics.
+
+Inventory.
+
+Homepage Banner.
+
+Settings.
+
+------------------------------------------------------------
+
+BACKEND
+
+Node Express MongoDB.
+
+REST API.
+
+JWT Authentication.
+
+Role based authentication.
+
+Image upload.
+
+Email.
+
+Coupons.
+
+Payments.
+
+Inventory.
+
+------------------------------------------------------------
+
+PAYMENT
+
+Stripe.
+
+Razorpay.
+
+Cash on Delivery.
+
+------------------------------------------------------------
+
+DATABASE
+
+Users
+
+Products
+
+Orders
+
+Categories
+
+Wishlist
+
+Reviews
+
+Coupons
+
+Payments
+
+Addresses
+
+------------------------------------------------------------
+
+SEO
+
+Lazy loading.
+
+Responsive.
+
+Accessibility.
+
+Image optimization.
+
+Schema.
+
+------------------------------------------------------------
+
+SECURITY
+
+Helmet.
+
+Rate Limiter.
+
+JWT.
+
+Bcrypt.
+
+Validation.
+
+XSS Protection.
+
+------------------------------------------------------------
+
+IMPORTANT
+
+Do NOT stop after generating one page.
+
+Continue generating the complete project.
+
+Generate all pages.
+
+Generate all backend.
+
+Generate admin panel.
+
+Generate database.
+
+Connect frontend and backend.
+
+Create professional folder structure.
+
+Fix all errors automatically.
+
+Ensure the project runs successfully after npm install.
+
+When finished, verify there are no compilation errors.
+
+Keep generating until the entire production-ready application is complete.

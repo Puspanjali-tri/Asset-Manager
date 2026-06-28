@@ -1,0 +1,267 @@
+## HERO SECTION
+
+This hero section should feel like a luxury perfume advertisement mixed with an Apple product launch.
+
+**DO NOT use:**
+
+* 3D rotating cake
+* Floating cake
+* Automatic cake carousel
+* Hero slider
+* Heavy particles
+* Distracting animations
+* Overly flashy effects
+
+Instead, create a clean, elegant, cinematic hero experience.
+
+---
+
+### Layout
+
+Use a two-column layout.
+
+**Left Side (40%)**
+
+* Premium typography.
+* Large elegant headline.
+* Small description.
+* Two CTA buttons.
+* Trust badges.
+* Smooth text reveal animation.
+
+**Right Side (60%)**
+A full-height cinematic hero video showing a pastry chef creating a luxury cake.
+
+The video should:
+
+* autoplay
+* muted
+* loop infinitely
+* play seamlessly
+* have rounded corners
+* subtle glass border
+* soft shadow
+* premium luxury appearance
+
+---
+
+### Hero Video
+
+The video should show only the elegant hands of a female pastry chef.
+
+Never show the face.
+
+Sequence:
+
+Fresh sponge cake placed on marble.
+
+↓
+
+Buttercream spread smoothly.
+
+↓
+
+Chocolate drizzle.
+
+↓
+
+Fresh strawberries placed carefully.
+
+↓
+
+Blueberries.
+
+↓
+
+Edible flowers.
+
+↓
+
+Gold leaf.
+
+↓
+
+Finished luxury cake slowly rotating on a marble stand.
+
+The camera should use slow cinematic movements.
+
+The overall feeling should be calm, premium and luxurious.
+
+---
+
+### Hero Background
+
+Instead of animated particles,
+
+Create
+
+Soft cream gradient
+
+Warm beige gradient
+
+Subtle grain texture
+
+Very light moving glow
+
+Blurred background blobs
+
+Soft ambient lighting
+
+No distracting effects.
+
+---
+
+### Headline
+
+Crafted with Love,
+Designed for Every Celebration.
+
+Use Split Text animation.
+
+Each word reveals smoothly.
+
+Duration
+
+1 second
+
+Ease
+
+Power4.out
+
+---
+
+### Description
+
+Freshly baked luxury cakes made with premium ingredients and handcrafted by passionate pastry chefs.
+
+Fade upward.
+
+Delay after headline.
+
+---
+
+### CTA Buttons
+
+Primary
+
+Order Your Cake
+
+Secondary
+
+Explore Collection
+
+Buttons should have
+
+Magnetic hover
+
+Soft glow
+
+Ripple effect
+
+Arrow slide animation
+
+---
+
+### Trust Badges
+
+⭐⭐⭐⭐⭐ 5.0 Rating
+
+5000+ Happy Customers
+
+Freshly Baked Daily
+
+100% Premium Ingredients
+
+Fade one after another.
+
+---
+
+### Scroll Indicator
+
+Minimal animated scroll indicator.
+
+Small bouncing arrow.
+
+Very subtle.
+
+---
+
+### Navbar Overlay
+
+Transparent glass navbar.
+
+When scrolling
+
+Background becomes white.
+
+Soft blur.
+
+Elegant shadow.
+
+---
+
+### Entrance Animation
+
+When page loads
+
+Background fades in.
+
+↓
+
+Headline reveals word by word.
+
+↓
+
+Description fades upward.
+
+↓
+
+Buttons appear.
+
+↓
+
+Trust badges appear one by one.
+
+↓
+
+Hero video fades in with slight scale animation.
+
+No sudden animations.
+
+Everything should feel calm and luxurious.
+
+---
+
+### Micro Interactions
+
+Buttons lift slightly.
+
+Images scale slightly.
+
+Hover shadows.
+
+Smooth transitions.
+
+Cursor glow.
+
+---
+
+### Animation Style
+
+Apple
+
+Stripe
+
+Cuberto
+
+Awwwards
+
+Luxury bakery commercial.
+
+Keep animations minimal and elegant.
+
+The hero should immediately communicate premium craftsmanship rather than visual complexity.
+
+Less animation, more storytelling.
+
+The focus should always remain on the beautiful cake-making video.

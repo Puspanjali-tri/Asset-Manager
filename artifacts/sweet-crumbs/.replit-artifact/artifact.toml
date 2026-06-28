@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Sweet Crumbs"
+version = "1.0.0"
+id = "artifacts/sweet-crumbs"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23111
+
+[services.development]
+run = "pnpm --filter @workspace/sweet-crumbs run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/sweet-crumbs", "run", "build" ]
+publicDir = "artifacts/sweet-crumbs/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23111"
+BASE_PATH = "/"
